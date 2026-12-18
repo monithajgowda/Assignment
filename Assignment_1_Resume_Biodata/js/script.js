@@ -1,0 +1,1 @@
+$(document).ready(function(){ $('#year').text(new Date().getFullYear()); $('.menu-toggle').on('click',function(){ $('nav').toggle(); }); $('#print-page').on('click',function(){ window.print(); }); });
