@@ -11,3 +11,5 @@ Personalized for **Monitha TJ (1BI24CS131)**.
 
 ## Run
 Open `index.html` in a browser or use the VS Code Live Server extension. Internet access is required for jQuery from its CDN.
+
+  deployed link. https://assignment-assignment1resumebiodata-lemon.vercel.app
