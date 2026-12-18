@@ -1,0 +1,1 @@
+$(document).ready(function(){ $('#phone').on('input',function(){this.value=this.value.replace(/\\D/g,'').slice(0,10);}); $('#registration-form').on('submit',function(){return window.confirm('Do you want to submit the registration form?');}); });
